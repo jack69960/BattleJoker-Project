@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/BattleJoker_Projectsfff.iml" filepath="$PROJECT_DIR$/.idea/BattleJoker_Projectsfff.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BattleJokernew/BattleJokernew.iml" filepath="$PROJECT_DIR$/BattleJokernew/BattleJokernew.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JokerServer/JokerServer.iml" filepath="$PROJECT_DIR$/JokerServer/JokerServer.iml" />
+    </modules>
+  </component>
+</project>
